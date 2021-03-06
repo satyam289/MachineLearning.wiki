@@ -1,4 +1,4 @@
-# ML Links
+# Links
 
 List of all the lessons learned, best practices, and links from my time studying machine learning. 
 
