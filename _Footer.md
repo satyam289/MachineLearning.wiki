@@ -1,1 +1,1 @@
-More Details : Page 2
+More Details : Page 2 (**Learning Machine Learning**)
