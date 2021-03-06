@@ -1,1 +1,1 @@
-More Details : Page 2 (**Learning Machine Learning**)
+More Tutorials: Page 2 [Learning Machine Learning](https://github.com/satyam289/MachineLearning/wiki/Learning-Machine-Learning)
